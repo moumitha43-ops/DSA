@@ -12,12 +12,10 @@ class Solution {
             for(int j=0;j<grid[0].length;j++){
                 if(grid[i][j]==1){
                     row_start = Math.min(row_start,j);
+                    col_start = Math.max(col_start,j);
                    
                 }
-                if(grid[i][grid[0].length-j-1]==1){
-                    col_start = Math.max(col_start,grid[0].length-j-1);
-                    
-                }
+                
             }
             
         }
