@@ -12,9 +12,7 @@ class Solution {
                 return cnt;
             }
         }
-        for(int i=0;i<tickets.length;i++){
-            System.out.print(tickets[i]+" ");
-        }System.out.println("-"+cnt);
+        
         }
         return cnt;
     }
