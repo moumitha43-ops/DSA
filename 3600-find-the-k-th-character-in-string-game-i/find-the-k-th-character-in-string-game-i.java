@@ -13,8 +13,6 @@ class Solution {
                 sb.append((char)(ch+1));
             }
         }
-        System.out.println(sb.toString());
-        
         return f(sb.toString(),k);
         
     }
