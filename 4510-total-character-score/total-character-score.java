@@ -1,16 +1,12 @@
 class Solution {
     public int calculateScore(String word, String chars, int[] limits) {
+        int freq[] = new int[26];
+        for(char c:word.toCharArray()){
+           freq[c-'a']++;
+        }
         int sum=0;
-        for(int i=0;i<chars.length();i++){
-            int cnt=0;
-            int mini = Integer.MAX_VALUE;
-            for(char ch : word.toCharArray()){
-                if(ch==chars.charAt(i)){
-                    cnt++;
-                }
-            }
-            mini = Math.min(cnt,limits[i]);
-            sum+=mini;
+        for(int i=0;i<limits.length;i++){
+            sum+=Math.min(freq[chars.charAt(i)-'a'],limits[i]);
         }return sum;
     }
 }
